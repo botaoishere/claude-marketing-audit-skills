@@ -35,7 +35,7 @@ Paste a URL and it generates a **Marketing Gap Register** DOCX: a title page, a 
 ## Install
 
 ```bash
-git clone https://github.com/jamalishere/claude-marketing-audit-skills.git
+git clone https://github.com/botaoishere/claude-marketing-audit-skills.git
 cd claude-marketing-audit-skills
 pip install -r requirements.txt
 
